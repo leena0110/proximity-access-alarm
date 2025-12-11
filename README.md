@@ -75,7 +75,6 @@ proximity-access-alarm/
 │ └── hardware-setup.jpg
 ├── README.md # This file
 └── .gitignore # Git ignore rules
-
 text
 
 ## 🔨 Building & Flashing
