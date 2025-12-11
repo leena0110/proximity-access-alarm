@@ -61,20 +61,23 @@ An **STM32F401CCU6**-based security system that detects unauthorized approach us
 | **Error/No Object** | ⏹️ NO OBJ | OFF | OFF | OFF | `No Object Detect` |
 
 ## 📁 Project Structure
+
+```tree
 proximity-access-alarm/
-├── src/ # Source code
-│ └── main.c # Main application (developed in Keil MDK)
-├── keil-project/ # Keil uVision project files
-│ ├── Project.uvprojx # Keil project file
-│ └── startup_stm32f401xx.s
-├── docs/ # Documentation
-│ ├── pinout.md # Detailed pin connections
-│ └── workflow.md # Program flow & logic
-├── images/ # Visual documentation
-│ ├── circuit-diagram.png
-│ └── hardware-setup.jpg
-├── README.md # This file
-└── .gitignore # Git ignore rules
+├── src/
+│   └── main.c
+├── keil-project/
+│   ├── Project.uvprojx
+│   └── startup_stm32f401xx.s
+├── docs/
+│   ├── pinout.md
+│   └── workflow.md
+├── images/
+│   ├── circuit-diagram.png
+│   └── hardware-setup.jpg
+├── README.md
+└── .gitignore
+```
 text
 
 ## 🔨 Building & Flashing
